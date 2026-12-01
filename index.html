@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marc Event — Event Planner & Production</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="Marc Event Accueil">
+        <div class="logo-badge logo-sm">
+          <img src="logo.png" alt="Marc Event Logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Marc <span class="text-red">Event</span></span>
+          <span class="brand-sub" data-i18n="brand_tagline">L'Art de Sublimer Vos Moments</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#about" data-i18n="nav_about">À propos</a>
+        <a href="#gallery" data-i18n="nav_gallery">Galerie</a>
+        <a href="#events" data-i18n="nav_events">Événements</a>
+        <a href="#donations" data-i18n="nav_donations">Dons</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <!-- Language Switcher -->
+        <div class="lang-switcher" role="group" aria-label="Sélecteur de langue">
+          <button type="button" class="lang-btn active" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+        </div>
+
+        <!-- Dark/Light Theme Toggle -->
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Changer de thème">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+          <span id="themeLabel" data-i18n="theme_dark">Nuit</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero">
+    <!-- Highlighted Logo Watermark in Background -->
+    <div class="hero-logo-watermark" aria-hidden="true">
+      <img src="logo.png" alt="" />
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge-pill" data-i18n="hero_badge">Agence Événementielle & Production</span>
+        <h1 data-i18n="hero_title">Créons Ensemble des Expériences Inoubliables</h1>
+        <p data-i18n="hero_desc">
+          De la conception scénique à la coordination complète, Marc Event transforme vos galas, concerts, conférences et célébrations privées en moments d'exception.
+        </p>
+        <div class="hero-actions">
+          <a href="#events" class="btn btn-primary" data-i18n="hero_cta_events">Événements à venir</a>
+          <a href="#contact" class="btn btn-outline-light" data-i18n="hero_cta_contact">Nous Contacter</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>+++</strong>
+            <span data-i18n="stat_events">Événements Réalisés</span>
+          </div>
+          <div class="stat-item">
+            <strong>15K+</strong>
+            <span data-i18n="stat_guests">Participants Satisfaits</span>
+          </div>
+          <div class="stat-item">
+            <strong>100%</strong>
+            <span data-i18n="stat_passion">Engagement & Rigueur</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-logo-showcase">
+        <div class="logo-spotlight">
+          <img src="logo.png" alt="Marc Event Emblème Officiel" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= À PROPOS DE NOUS ================= -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="about_kicker">Identité & Vision</span>
+        <h2 data-i18n="about_title">À Propos de Nous</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- Qui sommes-nous / Mission / Objectifs -->
+      <div class="about-pillars">
+        <article class="pillar-card">
+          <div class="pillar-icon"><i class="fa-solid fa-crown"></i></div>
+          <h3 data-i18n="who_title">Qui Sommes-Nous ?</h3>
+          <p data-i18n="who_text">
+            Marc Event est une agence spécialisée dans la planification, la production et la gestion d'événements culturels, corporatifs et sociaux. Nous allions créativité, rigueur logistique et élégance pour offrir des prestations sur mesure.
+          </p>
+        </article>
+
+        <article class="pillar-card">
+          <div class="pillar-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <h3 data-i18n="mission_title">Notre Mission</h3>
+          <p data-i18n="mission_text">
+            Offrir à chaque client et chaque spectateur une expérience immersive, fluide et mémorable en valorisant les talents locaux, la culture et l'excellence organisationnelle à chaque étape.
+          </p>
+        </article>
+
+        <article class="pillar-card">
+          <div class="pillar-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3 data-i18n="objectives_title">Nos Objectifs</h3>
+          <ul class="objectives-list">
+            <li data-i18n="obj_1">Élever les standards de la production événementielle en Haïti et à l'international.</li>
+            <li data-i18n="obj_2">Créer des plateformes de rencontre entre artistes, entrepreneurs et public.</li>
+            <li data-i18n="obj_3">Garantir une sécurité, une ponctualité et une hospitalité irréprochables.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Présentation de l'équipe -->
+      <div class="team-subsection">
+        <h3 class="subsection-title" data-i18n="team_title">Présentation de l’Équipe</h3>
+        <p class="subsection-desc" data-i18n="team_subtitle">Des professionnels passionnés dédiés à la réussite de chaque projet.</p>
+
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="team-avatar">
+              <span>MA</span>
+            </div>
+            <h4>Marc Philibert</h4>
+            <span class="team-role" data-i18n="role_ceo">Fondateur & Directeur Général</span>
+            <p data-i18n="bio_ceo">Stratège événementiel et directeur artistique avec plus de 8 ans d'expérience dans la production de grands rassemblements.</p>
+          </div>
+
+          <div class="team-card">
+            <div class="team-avatar">
+              <span>DD</span>
+            </div>
+            <h4>Dadlin Dacéus</h4>
+            <span class="team-role" data-i18n="role_ops">Directeur des Opérations & Logistique</span>
+            <p data-i18n="bio_ops">Expert en coordination terrain, gestion des prestataires, accueil VIP et respect strict des chronogrammes.</p>
+          </div>
+
+          <div class="team-card">
+            <div class="team-avatar">
+              <span>BS</span>
+            </div>
+            <h4>Baby Sound</h4>
+            <span class="team-role" data-i18n="role_tech">Responsable Technique & Scénographie</span>
+            <p data-i18n="bio_tech">Spécialiste son, lumière, design de scène et intégration audiovisuelle haute définition.</p>
+          </div>
+
+          <div class="team-card">
+            <div class="team-avatar">
+              <span>CR</span>
+            </div>
+            <h4>Carry</h4>
+            <span class="team-role" data-i18n="role_comm">Chargé de Communication & Relations Presse</span>
+            <p data-i18n="bio_comm">Pilote l'image de marque, les partenariats sponsors, la billetterie et la couverture médiatique.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALERIE D'ÉVÉNEMENTS ================= -->
+  <section id="gallery" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="gallery_kicker">Réalisations & Retours</span>
+        <h2 data-i18n="gallery_title">Galerie d’Événements Réalisés</h2>
+        <div class="section-line"></div>
+        <p class="section-lead" data-i18n="gallery_desc">
+          Découvrez nos productions passées accompagnées de nos analyses professionnelles, des avis des participants et des échos de la presse.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-bar">
+        <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter_all">Tous</button>
+        <button type="button" class="filter-btn" data-filter="gala" data-i18n="filter_gala">Galas & Prestige</button>
+        <button type="button" class="filter-btn" data-filter="concert" data-i18n="filter_concert">Concerts & Culture</button>
+        <button type="button" class="filter-btn" data-filter="corporate" data-i18n="filter_corp">Conférences</button>
+      </div>
+
+      <!-- Realized Events Grid -->
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Event 1 -->
+        <article class="gallery-card" data-category="gala">
+          <div class="gallery-media gala-bg">
+            <span class="media-badge" data-i18n="tag_completed">Réalisé • Oct 2025</span>
+            <div class="media-overlay">
+              <i class="fa-solid fa-champagne-glasses"></i>
+              <span>Champagne en blanc</span>
+            </div>
+          </div>
+          <div class="gallery-body">
+            <h3>Champagne en blanc</h3>
+            <p class="pro-comment">
+              <strong data-i18n="pro_note_label">Commentaire Professionnel :</strong>
+              <span data-i18n="gal_1_pro">Scénographie sur mesure pour 450 invités VIP, acoustique calibrée et service protocolaire synchronisé à la minute près.</span>
+            </p>
+            <div class="feedback-box">
+              <p class="user-quote" data-i18n="gal_1_user">« Une organisation impeccable du tapis rouge jusqu'au dernier morceau. L'ambiance était magique ! » — <strong>R. Desrosiers, Participant</strong></p>
+              <p class="press-quote"><i class="fa-regular fa-newspaper"></i> <span data-i18n="gal_1_press"><strong>Journal Le Nouvelliste / Presse Culturelle :</strong> « Marc Event signe l'une des soirées les plus élégantes et mieux structurées de la saison. »</span></p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Event 2 -->
+        <article class="gallery-card" data-category="concert">
+          <div class="gallery-media concert-bg">
+            <span class="media-badge" data-i18n="tag_completed">Réalisé • Août 2025</span>
+            <div class="media-overlay">
+              <i class="fa-solid fa-music"></i>
+              <span>Festi Color</span>
+            </div>
+          </div>
+          <div class="gallery-body">
+            <h3>Festi Color</h3>
+            <p class="pro-comment">
+              <strong data-i18n="pro_note_label">Commentaire Professionnel :</strong>
+              <span data-i18n="gal_2_pro">Gestion de foule de plus de 2 500 spectateurs, double scène rotative réduisant les temps de pause entre artistes à 7 minutes.</span>
+            </p>
+            <div class="feedback-box">
+              <p class="user-quote" data-i18n="gal_2_user">« Zéro attente à l'entrée, son cristallin et sécurité rassurante. Vivement la prochaine édition ! » — <strong>M. Toussaint, Spectatrice</strong></p>
+              <p class="press-quote"><i class="fa-regular fa-newspaper"></i> <span data-i18n="gal_2_press"><strong>Radio Télé Caraïbes (Chronique Culture) :</strong> « Une maîtrise technique rare qui confirme le professionnalisme de l'équipe Marc Event. »</span></p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Event 3 -->
+        <article class="gallery-card" data-category="corporate">
+          <div class="gallery-media corp-bg">
+            <span class="media-badge" data-i18n="tag_completed">Réalisé • Mai 2025</span>
+            <div class="media-overlay">
+              <i class="fa-solid fa-microphone-lines"></i>
+              <span>Oze Tour avec Abigaïl</span>
+            </div>
+          </div>
+          <div class="gallery-body">
+            <h3>Oze Tour avec Abigaïl</h3>
+            <p class="pro-comment">
+              <strong data-i18n="pro_note_label">Commentaire Professionnel :</strong>
+              <span data-i18n="gal_3_pro">Production hybride avec diffusion en direct, traduction simultanée et espaces de networking interactifs pour 600 jeunes entrepreneurs.</span>
+            </p>
+            <div class="feedback-box">
+              <p class="user-quote" data-i18n="gal_3_user">« Chaque panel a commencé à l'heure exacte. J'ai noué des contacts précieux grâce à l'espace B2B. » — <strong>J. Baptiste, Participant</strong></p>
+              <p class="press-quote"><i class="fa-regular fa-newspaper"></i> <span data-i18n="gal_3_press"><strong>Mag Haïti Économie :</strong> « Un modèle d'organisation corporative au service de l'innovation. »</span></p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ÉVÉNEMENTS À VENIR ================= -->
+  <section id="events" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="events_kicker">Billetterie & Agenda</span>
+        <h2 data-i18n="events_title">Événements à Venir</h2>
+        <div class="section-line"></div>
+        <p class="section-lead" data-i18n="events_desc">
+          Consultez nos prochains rendez-vous, découvrez les flyers officiels et réservez votre place en quelques clics.
+        </p>
+      </div>
+
+      <div class="events-grid">
+        <!-- Upcoming Event 1 -->
+        <article class="event-card">
+          <div class="event-flyer" onclick="openFlyerModal('Champagne en blanc', 'Dimanche ....... 2026 • 20h00', 'Hôtel El Rancho, Pétion-Ville', '25 USD (Standard) / 50 USD (VIP)')">
+            <div class="flyer-art flyer-1">
+              <div class="flyer-top-logo">
+                <span>Marc <em>Event</em></span>
+                <small>PRESENTS</small>
+              </div>
+              <div class="flyer-center">
+                <span class="flyer-tag">EXCLUSIVE NIGHT</span>
+                <h4>Dîner<br/>EDITION</h4>
+                <p>LIVE MUSIC • DJ SET • GALA</p>
+              </div>
+              <div class="flyer-bottom">
+                <span>31 DÉC 2026</span>
+                <span>•</span>
+                <span>25$ / 50$</span>
+              </div>
+            </div>
+            <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> <span data-i18n="view_flyer">Voir le Flyer</span></span>
+          </div>
+
+          <div class="event-details">
+            <div class="event-date-pill">31 DÉC 2026 • HH:MM</div>
+            <h3>Dîner</h3>
+            <ul class="event-meta">
+              <li><i class="fa-solid fa-location-dot"></i> <strong>Adresse :</strong> Cormier</li>
+              <li><i class="fa-solid fa-ticket"></i> <strong>Prix :</strong> 25 USD (Standard) — 50 USD (VIP)</li>
+              <li><i class="fa-solid fa-shirt"></i> <strong>Dress Code :</strong>................</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-block" onclick="openTicketModal('Dîner', '25 USD / 50 USD')">
+              <i class="fa-solid fa-ticket"></i> <span data-i18n="btn_buy_ticket">Réserver ma place / Acheter un ticket</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Upcoming Event 2 -->
+        <article class="event-card">
+          <div class="event-flyer" onclick="openFlyerModal('Forum Créativité & Entrepreneuriat 2027', '.......... 2027 • HH:MM', 'Centre de Convention, Cap-Haïtien', '15 USD (Étudiant) / 30 USD (Pro)')">
+            <div class="flyer-art flyer-2">
+              <div class="flyer-top-logo">
+                <span>Marc <em>Event</em></span>
+                <small>CONFERENCE</small>
+              </div>
+              <div class="flyer-center">
+                <span class="flyer-tag">MASTERCLASS & NETWORKING</span>
+                <h4>FORUM CRÉATIVITÉ<br/>& IMPACT</h4>
+                <p>PANELS • WORKSHOPS • PITCH</p>
+              </div>
+              <div class="flyer-bottom">
+                <span>.... 2027</span>
+                <span>•</span>
+                <span>15$ / 30$</span>
+              </div>
+            </div>
+            <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> <span data-i18n="view_flyer">Voir le Flyer</span></span>
+          </div>
+
+          <div class="event-details">
+            <div class="event-date-pill">.... 2027 • 09:00</div>
+            <h3>Forum Créativité & Entrepreneuriat 2027</h3>
+            <ul class="event-meta">
+              <li><i class="fa-solid fa-location-dot"></i> <strong>Adresse :</strong> ............., ...................</li>
+              <li><i class="fa-solid fa-ticket"></i> <strong>Prix :</strong> 15 USD (Accès Général) — 30 USD (Pass Certificat + Déjeuner)</li>
+              <li><i class="fa-solid fa-users"></i> <strong>Places :</strong> Limitées à 250 participants</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-block" onclick="openTicketModal('Forum Créativité & Entrepreneuriat 2027', '15 USD / 30 USD')">
+              <i class="fa-solid fa-ticket"></i> <span data-i18n="btn_buy_ticket">Réserver ma place / Acheter un ticket</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION DONS & SPONSORING ================= -->
+  <section id="donations" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="don_kicker">Soutenir l'Excellence</span>
+        <h2 data-i18n="don_title">Dons & Partenariats</h2>
+        <div class="section-line"></div>
+        <p class="section-lead" data-i18n="don_desc">
+          Si vous aimez Marc Event et son travail, faites un don pour supporter l’équipe et contribuer au rayonnement de nos projets culturels et communautaires.
+        </p>
+      </div>
+
+      <div class="donation-wrapper">
+        <!-- Amount Selector ($10 - $30 - $50 à X) -->
+        <div class="donation-card">
+          <h3 data-i18n="don_choose_amount">Choisissez le montant de votre soutien</h3>
+          <div class="amount-grid" role="group" aria-label="Montants de don">
+            <button type="button" class="amount-btn active" data-amount="10">$10</button>
+            <button type="button" class="amount-btn" data-amount="30">$30</button>
+            <button type="button" class="amount-btn" data-amount="50">$50</button>
+            <div class="custom-amount-box">
+              <span>$</span>
+              <input type="number" id="customAmountInput" min="1" placeholder="X (Autre)" aria-label="Montant personnalisé X" />
+            </div>
+          </div>
+
+          <p class="selected-summary">
+            <span data-i18n="don_selected_label">Montant sélectionné :</span>
+            <strong id="selectedAmountDisplay">$10 USD</strong>
+          </p>
+
+          <!-- Payment Methods: Zelle, MonCash, Natcash -->
+          <h4 class="payment-heading" data-i18n="don_methods_title">Moyens de contribution disponibles</h4>
+          <div class="payment-methods">
+            <div class="pay-card">
+              <div class="pay-badge zelle">Zelle</div>
+              <p><strong>Marc Event Official</strong></p>
+              <small>marcevent.ht@gmail.com</small>
+              <button type="button" class="copy-btn" onclick="copyText('marcevent.ht@gmail.com', this)">
+                <i class="fa-regular fa-copy"></i> <span data-i18n="copy">Copier</span>
+              </button>
+            </div>
+
+            <div class="pay-card">
+              <div class="pay-badge moncash">MonCash</div>
+              <p><strong>Marc Event</strong></p>
+              <small>+509 37 14 8406</small>
+              <button type="button" class="copy-btn" onclick="copyText('+509 37 14 8406', this)">
+                <i class="fa-regular fa-copy"></i> <span data-i18n="copy">Copier</span>
+              </button>
+            </div>
+
+            <div class="pay-card">
+              <div class="pay-badge natcash">Natcash</div>
+              <p><strong>Marc Event</strong></p>
+              <small>+509 .............</small>
+              <button type="button" class="copy-btn" onclick="copyText('+509 37 14 8406', this)">
+                <i class="fa-regular fa-copy"></i> <span data-i18n="copy">Copier</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="donation-actions">
+            <button type="button" class="btn btn-primary" onclick="confirmDonationWhatsApp()">
+              <i class="fa-solid fa-heart"></i> <span data-i18n="btn_confirm_don">Confirmer mon don via WhatsApp</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Become Official Sponsor Card -->
+        <aside class="sponsor-cta-card">
+          <div class="sponsor-icon"><i class="fa-solid fa-handshake"></i></div>
+          <h3 data-i18n="sponsor_box_title">Associez Votre Marque à Nos Événements</h3>
+          <p data-i18n="sponsor_box_text">
+            Bénéficiez d'une visibilité premium sur nos supports officiels, nos scènes, nos campagnes digitales et nos espaces VIP.
+          </p>
+          <a href="#contact" class="btn btn-dark btn-block" id="becomeSponsorBtn">
+            <i class="fa-solid fa-award"></i> <span data-i18n="btn_become_sponsor">Devenir Sponsor Officiel</span>
+          </a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section id="contact" class="section contact-section">
+    <!-- Highlighted Logo in Background -->
+    <div class="contact-logo-bg" aria-hidden="true">
+      <img src="logo.png" alt="" />
+    </div>
+
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="contact_kicker">Parlons de Votre Projet</span>
+        <h2 data-i18n="contact_title">Contactez Marc Event</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <div class="contact-logo-mini">
+            <img src="logo.png" alt="Marc Event Logo" />
+          </div>
+          <h3 data-i18n="contact_direct">Coordonnées Directes</h3>
+          <p data-i18n="contact_sub">Disponible pour l'organisation d'événements, la billetterie et les partenariats officiels.</p>
+
+          <ul class="contact-list">
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <span data-i18n="phone_label">Téléphone & WhatsApp</span>
+                <a href="tel:+50937148406"><strong>+509 37 14 8406</strong></a>
+              </div>
+            </li>
+            <li>
+              <i class="fa-brands fa-whatsapp"></i>
+              <div>
+                <span>WhatsApp Direct</span>
+                <a href="https://wa.me/50937148406" target="_blank" rel="noopener"><strong>wa.me/50937148406</strong></a>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <span data-i18n="location_label">Zone d'intervention</span>
+                <strong>Haïti & International</strong>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="senderName" data-i18n="form_name">Nom complet</label>
+              <input type="text" id="senderName" required placeholder="Ex: Jean Baptiste" />
+            </div>
+            <div class="form-group">
+              <label for="senderPhone" data-i18n="form_phone">Téléphone / Email</label>
+              <input type="text" id="senderPhone" required placeholder="+509 ..." />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactSubject" data-i18n="form_subject">Objet de votre demande</label>
+            <select id="contactSubject">
+              <option value="event" data-i18n="opt_event">Organiser un événement</option>
+              <option value="sponsor" data-i18n="opt_sponsor">Devenir Sponsor Officiel</option>
+              <option value="ticket" data-i18n="opt_ticket">Information Billetterie / VIP</option>
+              <option value="press" data-i18n="opt_press">Presse & Médias</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="senderMessage" data-i18n="form_message">Message</label>
+            <textarea id="senderMessage" rows="4" required placeholder="Décrivez votre besoin ou proposition de partenariat..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">
+            <i class="fa-solid fa-paper-plane"></i> <span data-i18n="form_submit">Envoyer sur WhatsApp (+509 37 14 8406)</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- Official Sponsors Bar -->
+      <div class="sponsors-strip">
+        <span class="sponsors-label" data-i18n="footer_sponsors">Sponsors Officiels :</span>
+        <div class="sponsors-logos">
+          <span class="sponsor-pill">ISM</span>
+          <span class="sponsor-pill">360</span>
+          <span class="sponsor-pill">PC MEDIA GROUP</span>
+          <span class="sponsor-pill">AYITIZ</span>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-badge logo-sm">
+            <img src="logo.png" alt="Marc Event Logo" />
+          </div>
+          <div>
+            <h4>Marc <span class="text-red">Event</span></h4>
+            <p data-i18n="footer_about">Excellence, créativité et rigueur au service de vos événements.</p>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h5 data-i18n="footer_nav">Navigation</h5>
+          <a href="#about" data-i18n="nav_about">À propos</a>
+          <a href="#gallery" data-i18n="nav_gallery">Galerie</a>
+          <a href="#events" data-i18n="nav_events">Événements</a>
+          <a href="#donations" data-i18n="nav_donations">Dons</a>
+        </div>
+
+        <div class="footer-contact">
+          <h5 data-i18n="footer_contact_title">Contact Rapide</h5>
+          <p><i class="fa-solid fa-phone"></i> <a href="tel:+50937148406">+509 37 14 8406</a></p>
+          <p><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/50937148406" target="_blank" rel="noopener">WhatsApp Direct</a></p>
+        </div>
+
+        <div class="footer-social">
+          <h5 data-i18n="footer_follow">Suivez-Nous</h5>
+          <div class="social-icons">
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok"></i>
+            </a>
+            <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 <strong>Marc Event</strong>. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= TICKET RESERVATION MODAL ================= -->
+  <div class="modal-backdrop" id="ticketModal" aria-hidden="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" onclick="closeTicketModal()" aria-label="Fermer">&times;</button>
+      <h3 data-i18n="modal_ticket_title">Réservation de Ticket</h3>
+      <p class="modal-event-name" id="modalEventName"></p>
+      <p class="modal-event-price" id="modalEventPrice"></p>
+
+      <form id="ticketForm">
+        <div class="form-group">
+          <label for="buyerName" data-i18n="modal_buyer_name">Votre nom complet</label>
+          <input type="text" id="buyerName" required placeholder="Nom & Prénom" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ticketTier" data-i18n="modal_tier">Catégorie</label>
+            <select id="ticketTier">
+              <option value="Standard">Standard</option>
+              <option value="VIP">VIP</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ticketQty" data-i18n="modal_qty">Quantité</label>
+            <input type="number" id="ticketQty" min="1" max="20" value="1" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="ticketPayMethod" data-i18n="modal_pay">Moyen de paiement souhaité</label>
+          <select id="ticketPayMethod">
+            <option value="MonCash">MonCash (+509 37 14 8406)</option>
+            <option value="Natcash">Natcash (+509 ...........)</option>
+            <option value="Zelle">Zelle</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">
+          <i class="fa-brands fa-whatsapp"></i> <span data-i18n="modal_confirm">Finaliser la réservation sur WhatsApp</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= FLYER PREVIEW MODAL ================= -->
+  <div class="modal-backdrop" id="flyerModal" aria-hidden="true">
+    <div class="modal-box flyer-modal-box">
+      <button type="button" class="modal-close" onclick="closeFlyerModal()" aria-label="Fermer">&times;</button>
+      <div class="flyer-preview-card">
+        <div class="logo-badge logo-md">
+          <img src="logo.png" alt="Marc Event Logo" />
+        </div>
+        <h3 id="flyerModalTitle"></h3>
+        <p id="flyerModalDate" class="text-red"></p>
+        <p id="flyerModalAddress"></p>
+        <p id="flyerModalPrice"><strong></strong></p>
+        <button type="button" class="btn btn-primary" id="flyerBookBtn" data-i18n="btn_buy_ticket">Réserver ma place / Acheter un ticket</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
